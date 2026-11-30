@@ -1,0 +1,28 @@
+{
+  "campaign_name": "Mock Launch — Skyline CRM",
+  "timezone_note": "",
+  "posts": [
+    {
+      "post_id": "mock_p01",
+      "channel_id": "6afae7e0ece6dfde5fe2eaa3",
+      "platform": "twitter",
+      "due_at": "2026-12-01T14:00:00Z",
+      "mode": "customScheduled",
+      "text": "A $4,800 deal doesn't die in a meeting. It dies in row 214 of a spreadsheet nobody opened on Thursday.",
+      "media": []
+    },
+    {
+      "post_id": "mock_p02",
+      "channel_id": "6afae7e0ece6dfde5fe2eaa3",
+      "platform": "twitter",
+      "due_at": "2026-12-01T18:30:00Z",
+      "mode": "customScheduled",
+      "text": "1/ A 3-person sales team does not need a pipeline configured like a 300-person one.",
+      "metadata": {
+        "thread": [
+          "1/ A 3-person sales team does not need a pipeline configured like a 300-person one.",
+          "2/ Every field you add is a field nobody fills in. Six fields covers 90% of small-team deals.",
+          "3/ We shipped a CRM with no custom fields. Full list of what we left out tomorrow."
+        ]
+      }
+    }]}

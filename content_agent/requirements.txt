@@ -1,0 +1,7 @@
+deepagents==0.7.41
+langchain-core==1.8.4
+langchain-openrouter==0.3.0
+requests==2.34.2
+python-dotenv==1.2.4
+gspread==6.2.1
+google-auth==2.63.1
